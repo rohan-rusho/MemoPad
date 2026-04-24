@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <EditText
+                android:id="@+id/etMemoTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:fontFamily="sans-serif-black"
+                android:hint="The Creative Process"
+                android:textColor="@color/text_high_emphasis"
+                android:textColorHint="@color/text_low_emphasis"
+                android:textSize="32sp"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/cgTags"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:singleSelection="true"
+                app:selectionRequired="false">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipStrategy"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="# Strategy"
+                    android:textColor="@color/tag_text_selector"
+                    app:chipBackgroundColor="@color/tag_background_selector"
+                    app:chipIconVisible="false"
+                    app:checkedIconVisible="false"
+                    app:chipStrokeWidth="0dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipProject"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="# 2026 Project"
+                    android:textColor="@color/tag_text_selector"
+                    app:chipBackgroundColor="@color/tag_background_selector"
+                    app:chipIconVisible="false"
+                    app:checkedIconVisible="false"
+                    app:chipStrokeWidth="0dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipWork"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="# Work"
+                    android:textColor="@color/tag_text_selector"
+                    app:chipBackgroundColor="@color/tag_background_selector"
+                    app:chipIconVisible="false"
+                    app:checkedIconVisible="false"
+                    app:chipStrokeWidth="0dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipPersonal"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="# Personal"
+                    android:textColor="@color/tag_text_selector"
+                    app:chipBackgroundColor="@color/tag_background_selector"
+                    app:chipIconVisible="false"
+                    app:checkedIconVisible="false"
+                    app:chipStrokeWidth="0dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipIdeas"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="# Ideas"
+                    android:textColor="@color/tag_text_selector"
+                    app:chipBackgroundColor="@color/tag_background_selector"
+                    app:chipIconVisible="false"
+                    app:checkedIconVisible="false"
+                    app:chipStrokeWidth="0dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipFinance"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="# Finance"
+                    android:textColor="@color/tag_text_selector"
+                    app:chipBackgroundColor="@color/tag_background_selector"
+                    app:chipIconVisible="false"
+                    app:checkedIconVisible="false"
+                    app:chipStrokeWidth="0dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHealth"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="# Health"
+                    android:textColor="@color/tag_text_selector"
+                    app:chipBackgroundColor="@color/tag_background_selector"
+                    app:chipIconVisible="false"
+                    app:checkedIconVisible="false"
+                    app:chipStrokeWidth="0dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipTravel"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="# Travel"
+                    android:textColor="@color/tag_text_selector"
+                    app:chipBackgroundColor="@color/tag_background_selector"
+                    app:chipIconVisible="false"
+                    app:checkedIconVisible="false"
+                    app:chipStrokeWidth="0dp" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="24dp"
+                android:background="@color/divider" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardMemoContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/editor_bg"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/primary"
+                app:strokeWidth="1.5dp">
+
+                <EditText
+                    android:id="@+id/etMemoContent"
+                    android:layout_width="match_parent"
+                    android:layout_height="232dp"
+                    android:background="@null"
+                    android:gravity="top"
+                    android:hint="The creative process is rarely linear. It's a rhythmic dance..."
+                    android:importantForAutofill="no"
+                    android:inputType="textMultiLine"
+                    android:lineSpacingExtra="6dp"
+                    android:minLines="15"
+                    android:padding="24dp"
+                    android:textColor="@color/text_high_emphasis"
+                    android:textSize="17sp" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@+id/cbPinMemo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Pin this memo to dashboard"
+                android:textColor="@color/text_medium_emphasis"
+                app:buttonTint="@color/primary" />
+
+            <!-- Action Buttons Moved Inside Scrollable Area -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:paddingBottom="24dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSaveMemo"
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_marginEnd="12dp"
+                    android:backgroundTint="@color/primary"
+                    android:fontFamily="sans-serif-black"
+                    android:text="Save Memo"
+                    android:textAllCaps="false"
+                    android:textSize="16sp"
+                    app:cornerRadius="20dp"
+                    app:icon="@drawable/ic_premium_edit"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/cardDelete"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardDelete"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    app:cardBackgroundColor="@color/delete_bg"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:strokeWidth="0dp">
+                    <ImageView
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_premium_delete"
+                        app:tint="@color/error"
+                        android:contentDescription="Delete Memo" />
+                </com.google.android.material.card.MaterialCardView>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
